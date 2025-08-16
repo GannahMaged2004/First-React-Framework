@@ -1,0 +1,15 @@
+@import "tailwindcss";
+@plugin "flowbite-react/plugin/tailwindcss";
+@source "../.flowbite-react/class-list.json";
+
+@theme{
+
+    --color-main:#1abc9c;
+    --color-secondary: #2c3e50;
+    --color-tertiary: #212529;
+}
+
+
+.active{
+    @apply bg-main py-2.5 px-5 rounded-xl
+}
